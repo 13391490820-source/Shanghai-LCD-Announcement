@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "update_url": "https://raw.githubusercontent.com/13391490820/Shanghai-LCD-Announcement/main/version.json",
+  "auto_check": true,
+  "last_check": "",
+  "check_interval_days": 1,
+  "github_repo": "13391490820/Shanghai-LCD-Announcement",
+  "prefer_installer": true
+}

@@ -1,0 +1,10 @@
+{
+  "version": "2.5.0.0405",
+  "build_time": "2026-04-05",
+  "app_name": "LCD报站系统",
+  "changelog": "初始版本发布\n- 支持LCD模拟报站\n- 支持线路配置\n- 支持自动更新",
+  "download_url": "https://github.com/13391490820/Shanghai-LCD-Announcement/releases/download/v2.5.0.0405/LCD报站系统_v2.5.0.0405_Setup.exe",
+  "file_size": 0,
+  "mandatory": false,
+  "min_version": "2.0.0"
+}
